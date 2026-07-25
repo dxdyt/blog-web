@@ -1,324 +1,243 @@
 ---
 title: Chat2DB
-date: 2025-03-13T12:22:16+08:00
+date: 2026-07-25T14:18:26+08:00
 draft: False
-featuredImage: https://images.unsplash.com/photo-1739946544837-266f0d1d1590?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NDE4Mzk2NTB8&ixlib=rb-4.0.3
-featuredImagePreview: https://images.unsplash.com/photo-1739946544837-266f0d1d1590?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NDE4Mzk2NTB8&ixlib=rb-4.0.3
+featuredImage: https://images.unsplash.com/photo-1783961859503-2f6cd85f6e87?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ5NjAxODB8&ixlib=rb-4.1.0
+featuredImagePreview: https://images.unsplash.com/photo-1783961859503-2f6cd85f6e87?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ5NjAxODB8&ixlib=rb-4.1.0
 ---
 
-# [CodePhiliaX/Chat2DB](https://github.com/CodePhiliaX/Chat2DB)
-
-
-
+# [OtterMind/Chat2DB](https://github.com/OtterMind/Chat2DB)
 
 <div align="center">
-    <a href="https://trendshift.io/repositories/11808" target="_blank"><img src="https://trendshift.io/api/badge/repositories/11808" alt="CodePhiliaX%2FChat2DB | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
+  <img src="./icon.png" alt="Chat2DB" width="100">
+  <p><strong>An AI-powered database client and SQL workspace for developers, DBAs, analysts, and data teams.</strong></p>
 </div>
-<br/>
-<p align="center">
- <a href="https://discord.com/invite/uNjb3n5JVN" target="_blank">
-    <img src="https://img.shields.io/badge/-Join%20us%20on%20Discord-%237289DA.svg?style=flat&logo=discord&logoColor=white"
-            alt="chat on Discord"></a>
-<a href="https://twitter.com/intent/tweet?text=Chat2DB-An%20intelligent%20and%20versatile%20general-purpose%20SQL%20client%20and%20reporting%20tool%20for%20databases%20which%20integrates%20ChatGPT%20capabilities.&url=https://github.com/chat2db/Chat2DB&hashtags=ChatGPT,AGI,SQL%20Client,Reporting%20tool" target="blank" > <img src="https://img.shields.io/twitter/follow/_Chat2DB?label=Twitter&style=social" alt=""/> </a> 
-<a href="https://t.me/share/url?text=Chat2DB-An%20intelligent%20and%20versatile%20general-purpose%20SQL%20client%20and%20reporting%20tool%20for%20databases%20which%20integrates%20ChatGPT%20capabilities.&url=https://github.com/chat2db/Chat2DB" target="_blank"><img src="https://img.shields.io/twitter/url?label=Telegram&logo=Telegram&style=social&url=https://github.com/chat2db/Chat2DB" alt="Share on Telegram"/></a>
-<a href="https://api.whatsapp.com/send?text=Chat2DB-An%20intelligent%20and%20versatile%20general-purpose%20SQL%20client%20and%20reporting%20tool%20for%20databases%20which%20integrates%20ChatGPT%20capabilities.%20https://github.com/chat2db/Chat2DB"><img src="https://img.shields.io/twitter/url?label=whatsapp&logo=whatsapp&style=social&url=https://github.com/chat2db/Chat2DB" /></a>
-<a href="https://www.reddit.com/submit?url=https://github.com/chat2db/Chat2DB&title=Chat2DB-An%20intelligent%20and%20versatile%20general-purpose%20SQL%20client%20and%20reporting%20tool%20for%20databases%20which%20integrates%20ChatGPT%20capabilities." target="blank"><img src="https://img.shields.io/twitter/url?label=Reddit&logo=Reddit&style=social&url=https://github.com/chat2db/Chat2DB" alt="Share on Reddit"/></a>
-<a href="mailto:?subject=Check%20this%20GitHub%20repository%20out.&body=Chat2DB-An%20intelligent%20and%20versatile%20general-purpose%20SQL%20client%20and%20reporting%20tool%20for%20databases%20which%20integrates%20ChatGPT%20capabilities.%3A%0Ahttps://github.com/chat2db/Chat2DB" target="_blank"><img src="https://img.shields.io/twitter/url?label=Gmail&logo=Gmail&style=social&url=https://github.com/chat2db/Chat2DB"/></a>
 
-</p>
 <div align="center">
   <a href="./README.md"><img alt="README in English" src="https://img.shields.io/badge/English-d9d9d9"></a>
   <a href="./README_CN.md"><img alt="简体中文版自述文件" src="https://img.shields.io/badge/简体中文-d9d9d9"></a>
   <a href="./README_JA.md"><img alt="日本語のREADME" src="https://img.shields.io/badge/日本語-d9d9d9"></a>
+  <a href="./README_ES.md"><img alt="README en español" src="https://img.shields.io/badge/Español-d9d9d9"></a>
+  <a href="./README_KO.md"><img alt="한국어 README" src="https://img.shields.io/badge/한국어-d9d9d9"></a>
+</div>
+
+## What is Chat2DB?
+
+Chat2DB Community is a free, cross-platform database client for Windows, macOS, and Linux. It runs entirely on your machine and combines a full-featured SQL workspace with an AI assistant that you connect to your own model.
+
+- **30+ databases** — MySQL, PostgreSQL, Oracle, SQL Server, ClickHouse, MongoDB, Redis, SQLite, MariaDB, TiDB, Hive, DB2, Snowflake, BigQuery, Elasticsearch, and more via plugins.
+- **SQL workspace** — editing, completion, formatting, execution, saved SQL, and execution history.
+- **AI assistant** — bring your own AI model to generate, explain, and optimize SQL in natural language.
+- **Database management** — browse metadata, manage tables and objects (DDL/DML), and edit data in place.
+- **Data import and export**, **dashboards and charts**, and an **[open-source CLI with MCP support](https://github.com/OtterMind/Chat2DB-CLI)**.
+
+<div align="center">
+
+[![Chat2DB workspace with SQL editor and AI assistant — click to watch the intro video](https://cdn.chat2db-ai.com/website/img/first_video_cover.webp)](https://cdn.chat2db-ai.com/website/video/first_sceen_en.mp4)
 
 </div>
 
+### Screenshots
 
-https://github.com/user-attachments/assets/4ae824cf-7d14-4d5b-9ceb-66481bcefc19
+| Dashboards and charts | ER diagrams |
+| --- | --- |
+| ![Dashboards and charts](https://cdn.chat2db-ai.com/website/img/bi_dashboard.png) | ![ER diagram](https://cdn.chat2db-ai.com/website/img/er_diagrams.png) |
 
+| Visual data management | Data import and export |
+| --- | --- |
+| ![Visual data management](https://cdn.chat2db-ai.com/website/img/visual_data_mnagement_en.png) | ![Data import and export](https://cdn.chat2db-ai.com/website/img/import_export_data_en.png) |
 
-Chat2DB is an intelligent, universal SQL client and data reporting tool that integrates AI capabilities. Chat2DB helps you write SQL queries faster, manage databases, generate reports, explore data, and interact with multiple databases. Chat2DB is an open-source project, and we welcome your contributions.
+## Quick Start
 
-**1. Intelligent SQL Generation**:  
-Chat2DB Pro supports AI-driven intelligent SQL development to help you write SQL queries faster.
+### Option 1: Desktop App
 
-**2. Database Management**:  
-Supports more than 10 databases, including MySQL, PostgreSQL, H2, Oracle, SQLServer, SQLite, MariaDB, ClickHouse, DM, Presto, DB2, OceanBase, Hive, KingBase, MongoDB, Redis, Snowflake, and more.
+Download the installer for your platform from [GitHub Releases](https://github.com/OtterMind/Chat2DB/releases), install it, and start connecting to your databases. No further setup is required.
 
-**3. Intelligent Report Generation**:  
-Chat2DB Pro supports AI-driven intelligent data reporting to help you generate dashboards faster.
+### Option 2: Docker
 
-**4. Data Structure Synchronization**:  
-Chat2DB Pro supports database table structure synchronization to help you sync database table structures faster.
+Requirements: Docker 19.03.0+, Docker Compose 2.0.0+ (Compose V2, only for the Compose variant), 2+ CPU cores, 4+ GiB RAM.
 
-## Feature Comparison
-
-<table style="width: 100%;">
-  <tr>
-    <th align="center">Feature</th>
-    <th align="center">Community Open Source</th>
-    <th align="center">Local</th>
-    <th align="center">Pro </th>
-  </tr>
-  <tr>
-    <td align="center">Database Types</td>
-    <td align="center">16+</td>
-    <td align="center">Target 100+</td>
-    <td align="center">Target 100+</td>
-  </tr>
-  <tr>
-    <td align="center">Supported AI</td>
-    <td align="center">Requires AI Configuration</td>
-    <td align="center">AI ready on installation</td>
-    <td align="center">AI ready on installation</td>
-  </tr>
-  <tr>
-    <td align="center">AI Capabilities</td>
-    <td align="center">Basic</td>
-    <td align="center">Varied</td>
-    <td align="center">Varied</td>
-  </tr>
-  <tr>
-    <td align="center">Visual Table Editor</td>
-    <td align="center">✅</td>
-    <td align="center">✅</td>
-    <td align="center">✅</td>
-  </tr>
-  <tr>
-    <td align="center">SQL Console</td>
-    <td align="center">✅</td>
-    <td align="center">✅</td>
-    <td align="center">✅</td>
-  </tr>
-  <tr>
-    <td align="center">SQL Formatting</td>
-    <td align="center">✅</td>
-    <td align="center">✅</td>
-    <td align="center">✅</td>
-  </tr>
-  <tr>
-    <td align="center">Save Query Records</td>
-    <td align="center">✅</td>
-    <td align="center">✅</td>
-    <td align="center">✅</td>
-  </tr>
-  <tr>
-    <td align="center">Theme Color Settings</td>
-    <td align="center">✅</td>
-    <td align="center">✅</td>
-    <td align="center">✅</td>
-  </tr>
-  <tr>
-    <td align="center">Data Structure Sync</td>
-    <td align="center">❌</td>
-    <td align="center">✅</td>
-    <td align="center">✅</td>
-  </tr>
-  <tr>
-    <td align="center">Database Grouping</td>
-    <td align="center">❌</td>
-    <td align="center">✅</td>
-    <td align="center">✅</td>
-  </tr>
-  <tr>
-    <td align="center">Database Structure Import/Export</td>
-    <td align="center">❌</td>
-    <td align="center">✅</td>
-    <td align="center">✅</td>
-  </tr>
-  <tr>
-    <td align="center">Data Import/Export</td>
-    <td align="center">❌</td>
-    <td align="center">✅</td>
-    <td align="center">✅</td>
-  </tr>
-  <tr>
-    <td align="center">Data Migration</td>
-    <td align="center">❌</td>
-    <td align="center">✅</td>
-    <td align="center">✅</td>
-  </tr>
-  <tr>
-    <td align="center">Copy/Clear Table</td>
-    <td align="center">❌</td>
-    <td align="center">✅</td>
-    <td align="center">✅</td>
-  </tr>
-  <tr>
-    <td align="center">Open and Run SQL Files</td>
-    <td align="center">❌</td>
-    <td align="center">✅</td>
-    <td align="center">✅</td>
-  </tr>
-  <tr>
-    <td align="center">UML Diagram</td>
-    <td align="center">❌</td>
-    <td align="center">In Development</td>
-    <td align="center">In Development</td>
-  </tr>
-  <tr>
-    <td align="center">Generate Code</td>
-    <td align="center">❌</td>
-    <td align="center">✅</td>
-    <td align="center">✅</td>
-  </tr>
-  <tr>
-    <td align="center">Copy Results as Insert/Update</td>
-    <td align="center">❌</td>
-    <td align="center">✅</td>
-    <td align="center">✅</td>
-  </tr>
-  <tr>
-    <td align="center">Modify Query Results</td>
-    <td align="center">❌</td>
-    <td align="center">✅</td>
-    <td align="center">✅</td>
-  </tr>
-  <tr>
-    <td align="center">Intelligent SQL Editor</td>
-    <td align="center">❌</td>
-    <td align="center">✅</td>
-    <td align="center">✅</td>
-  </tr>
-  <tr>
-    <td align="center">AI Table Creation</td>
-    <td align="center">❌</td>
-    <td align="center">✅</td>
-    <td align="center">✅</td>
-  </tr>
-  <tr>
-    <td align="center">AI Data Sets</td>
-    <td align="center">❌</td>
-    <td align="center">✅</td>
-    <td align="center">✅</td>
-  </tr>
-  <tr>
-    <td align="center">Chat2Excel</td>
-    <td align="center">❌</td>
-    <td align="center">✅</td>
-    <td align="center">✅</td>
-  </tr>
-  <tr>
-    <td align="center">Intelligent Dashboard</td>
-    <td align="center">❌</td>
-    <td align="center">✅</td>
-    <td align="center">✅</td>
-  </tr>
-  <tr>
-    <td align="center">Editor Settings</td>
-    <td align="center">❌</td>
-    <td align="center">✅</td>
-    <td align="center">✅</td>
-  </tr>
-  <tr>
-    <td align="center">Custom Shortcuts</td>
-    <td align="center">❌</td>
-    <td align="center">✅</td>
-    <td align="center">✅</td>
-  </tr>
-  <tr>
-    <td align="center">Cross-device Usage</td>
-    <td align="center">❌</td>
-    <td align="center">❌</td>
-    <td align="center">✅</td>
-  </tr>
-</table>
-
-## Download and Installation
-Chat2DB is a cross-platform application that supports Windows, MacOS, and Linux. You can download Chat2DB from the following links:
-- [Download Pro Version](https://chat2db.ai/download)
-- [Download Local Version](https://chat2db.ai/download)
-- [Download Open Source Version](https://github.com/CodePhiliaX/Chat2DB/releases/tag/v0.3.6)
-
-## Community Edition Docker Installation
-
-### System Requirements
-
-Before installing Chat2DB, ensure your system meets the following requirements:
-- Docker 19.03.0 or later
-- Docker Compose 1.25.0 or later
-- CPU >= 2 Cores
-- RAM >= 4 GiB
+First create the encryption key (see [Encryption Key](#encryption-key) for why it matters), then start the container:
 
 ```bash
-  docker rm chat2db
-  
-  docker run --name=chat2db -ti -p 10824:10824 -v ~/.chat2db-docker:/root/.chat2db  chat2db/chat2db:latest
+# Run once from a repository checkout. Re-running reuses the same valid key.
+git clone https://github.com/OtterMind/Chat2DB.git && cd Chat2DB
+./script/security/init-community-encryption-key.sh
 
-  docker start chat2db
-  
+docker run --detach \
+  --name chat2db-community \
+  --restart unless-stopped \
+  --publish 127.0.0.1:10825:10825 \
+  --volume "$HOME/.chat2db-community-docker:/root/.chat2db-community" \
+  --env CHAT2DB_COMMUNITY_ENCRYPTION_KEY_FILE=/run/secrets/chat2db-community-encryption.key \
+  --volume "$HOME/.config/chat2db-community/encryption.key:/run/secrets/chat2db-community-encryption.key:ro" \
+  chat2db/chat2db:latest
 ```
-## Code Debugging
 
-## Runtime Environment
+Then open `http://localhost:10825` in your browser.
 
-Note:
-If local debugging is needed:
-
-- Java runtime: <a href="https://adoptopenjdk.net/" target="_blank">Open JDK 17</a>
-- Node.js runtime: Node 16 <a href="https://nodejs.org/" target="_blank">Node.js</a>.
-
-**Clone the repository locally**
+Alternatively, use the bundled Compose definition:
 
 ```bash
-$ git clone git@github.com:chat2db/Chat2DB.git
+./script/security/init-community-encryption-key.sh
+docker compose --file docker/docker-compose.yml up --detach
 ```
 
-**Frontend Debugging**
+Notes:
+
+- To update, pull the new image, remove the old container, and run the start command again. Keep `~/.config/chat2db-community/encryption.key` across rebuilds.
+- The `docker run` example stores application data in `$HOME/.chat2db-community-docker`; the Compose definition uses the `chat2db-community-data` named volume. These locations do not share data.
+- Chat2DB Community 5.3.0 uses the independent `/root/.chat2db-community` directory and does not automatically migrate data from earlier images that used `/root/.chat2db`.
+
+## Security Notes
+
+Chat2DB Community is a single-user, local-first application. It has no user
+accounts or authorization boundaries between users. Keep the HTTP service
+bound to `127.0.0.1` or `::1` and do not expose it to other users or
+untrusted networks.
+
+Custom JDBC drivers are executable Java code — install them only from
+sources you trust. Imported configuration files, archives, SQL files,
+database contents, and AI responses remain untrusted data. See the
+[Security Policy](SECURITY.md) for the complete trust boundary and
+vulnerability reporting process.
+
+If you find this project useful, please give us a Star ⭐️ — it really helps!
+
+<div align="center">
+  <a href="https://github.com/OtterMind/Chat2DB"><img src="https://cdn.chat2db.ai/g/Area.gif" alt="Star Chat2DB on GitHub" width="600"></a>
+</div>
+
+## Encryption Key
+
+Chat2DB Community encrypts stored datasource passwords and AI model API keys with AES-256-GCM using a per-installation key. Create it once from a repository checkout (requires `openssl`):
 
 ```bash
-Node version must be 16 or higher  
-Use yarn only, npm is not supported
-$ cd Chat2DB/chat2db-client
-$ yarn
-$ yarn run start:web
+./script/security/init-community-encryption-key.sh
 ```
 
-**Backend Debugging**
+The key is written to `~/.config/chat2db-community/encryption.key`. **Back this file up separately and keep it across upgrades and container rebuilds** — replacing or losing it makes previously stored datasource passwords and AI model API keys unreadable. Web/headless startup fails when no valid key is provided; only Desktop mode creates a missing key automatically.
+
+<details>
+<summary>Key configuration reference (custom paths, resolution order, validation)</summary>
+
+The key must be valid Base64 that decodes to exactly 32 bytes. The bundled initializer generates the standard padded form: 44 Base64 characters ending in `=`. It is cryptographic key material, not a human-readable password. Datasource passwords and AI API keys use the same key with separate authenticated AAD values, so ciphertext from one purpose cannot be decrypted as the other.
+
+To use a custom path, pass it to the script and configure the same path when starting Chat2DB:
 
 ```bash
-$ cd ../chat2db-server
-$ mvn clean install # Maven version 3.8 or higher is required
-$ cd chat2db-server/chat2db-server-start/target/
-$ java -jar -Dloader.path=./lib -Dchatgpt.apiKey=xxxxx chat2db-server-start.jar  # 需要安装java 17以上版本，启动应用 chatgpt.apiKey 需要输入ChatGPT的key,如果不输入无法使用AIGC功能
+./script/security/init-community-encryption-key.sh /secure/path/chat2db-community.key
+
+java -Dloader.path=chat2db-community-server/chat2db-community-start/target/lib \
+    -Dchat2db.runtime.mode=community \
+    -Dchat2db.mode=WEB \
+    -Dchat2db.gui=false \
+    -Dchat2db.network.status=OFFLINE \
+    -Dchat2db.community.encryption-key-file=/secure/path/chat2db-community.key \
+    -Dserver.address=127.0.0.1 \
+    -Dserver.port=10825 \
+    -jar chat2db-community-server/chat2db-community-start/target/chat2db-community.jar
 ```
-**Standalone Deployment**
+
+The script's key-file path priority is the positional argument, `CHAT2DB_COMMUNITY_ENCRYPTION_KEY_FILE`, then the default path. It reuses a valid regular file, rejects symbolic links and non-regular files, and refuses to overwrite an invalid file. Keep the key readable only by the Chat2DB process owner.
+
+Key configuration is resolved in this order:
+
+1. JVM property `chat2db.community.encryption-key` containing the Base64 key.
+2. Environment variable `CHAT2DB_COMMUNITY_ENCRYPTION_KEY` containing the Base64 key.
+3. JVM property `chat2db.community.encryption-key-file` containing a key-file path.
+4. Environment variable `CHAT2DB_COMMUNITY_ENCRYPTION_KEY_FILE` containing a key-file path.
+5. Default file `~/.config/chat2db-community/encryption.key`.
+
+The first configured value is authoritative. A blank value, malformed Base64, a key that does not decode to 32 bytes, or an invalid key file fails startup instead of falling through to the next source. File-based configuration is recommended because it avoids placing the key value directly in process arguments or environment variables.
+
+Automatic key-file creation depends on `chat2db.mode`, not `chat2db.gui`. Community Desktop mode (`chat2db.runtime.mode=community` with `chat2db.mode=DESKTOP`) creates the selected key file when no inline key is configured and the file is missing. Any non-Desktop mode, including normal Web/headless startup, never creates a missing key and fails until a valid key is provided or initialized. The resolved key is cached for the process lifetime, so changing key configuration requires an application restart.
+
+</details>
+
+## Build from Source
+
+### Prerequisites
+
+- Java runtime: <a href="https://adoptium.net/temurin/releases/?version=17" target="_blank">Eclipse Temurin 17</a>
+- Node.js 18.17.0 or later
+- Maven 3.8 or later
+
+### Clone the Repository
+
 ```bash
-# chat2db-client
-$ npm run build:web:prod 
-$ cp -r dist ../chat2db-server/chat2db-server-start/src/main/resources/static/front 
-$ cp -r dist/index.html ../chat2db-server/chat2db-server-start/src/main/resources/thymeleaf
+git clone https://github.com/OtterMind/Chat2DB.git
 ```
 
-##  Contact Us
+### Frontend
 
+Use Yarn with the checked-in lockfile.
+
+```bash
+cd Chat2DB/chat2db-community-client
+yarn install --frozen-lockfile
+yarn run start:community:hot
+```
+
+### Backend
+
+```bash
+cd Chat2DB
+mvn -B clean package -Dmaven.test.skip=true -Dchat2db.finalName=chat2db-community \
+    -f chat2db-community-server/pom.xml \
+    -pl chat2db-community-start -am
+./script/security/init-community-encryption-key.sh
+java -Dloader.path=chat2db-community-server/chat2db-community-start/target/lib \
+    -Dchat2db.gui=false \
+    -Dchat2db.runtime.mode=community \
+    -Dchat2db.mode=WEB \
+    -Dchat2db.network.status=OFFLINE \
+    -Dchat2db.community.encryption-key-file="$HOME/.config/chat2db-community/encryption.key" \
+    -Dserver.address=127.0.0.1 \
+    -Dserver.port=10825 \
+    -Dspring.profiles.active=dev \
+    -jar chat2db-community-server/chat2db-community-start/target/chat2db-community.jar
+```
+
+### Build a Local Docker Image
+
+```bash
+./docker/docker-build.sh 5.3.0 chat2db/chat2db:5.3.0
+```
+
+## Community vs Commercial Editions
+
+The Community edition contains the full local database client described above, including custom AI model support. The commercial Pro and Enterprise editions build on the same core and add hosted AI services, user accounts, cloud storage and multi-device sync, and team collaboration and governance features. See [chat2db.ai](https://chat2db.ai) for details.
+
+## Contributing
+
+We welcome bug reports, feature requests, documentation improvements, testing feedback, and pull requests from the community.
+
+Before opening an issue or submitting a pull request, please read our [Contributing Guide](./CONTRIBUTING.md). It explains how to report bugs, suggest improvements, and make contributions easier for maintainers to review.
+
+- For bugs and feature requests, please use [GitHub Issues](https://github.com/OtterMind/Chat2DB/issues).
+- For questions, setup help, and open-ended discussions, please use [GitHub Discussions](https://github.com/OtterMind/Chat2DB/discussions).
+- If your pull request is related to an issue, please link it in the PR description.
+
+## Community and Support
+
+- GitHub Issues: [report a bug or request a feature](https://github.com/OtterMind/Chat2DB/issues)
+- GitHub Discussions: [ask questions and share ideas](https://github.com/OtterMind/Chat2DB/discussions)
+- Discord: [join our Discord server](https://discord.gg/uNjb3n5JVN)
 - Email: Chat2DB@ch2db.com
-- Discord: [Join our Discord server](https://discord.gg/JDkwB6JS8A)
-- Twitter: [@Chat2DB](https://x.com/Chat2DB_AI)
-- YouTube: [Chat2DB Channel](https://www.youtube.com/@chat2db.tutorial)
-- GitHub: [Chat2DB GitHub](https://github.com/codePhiliaX/chat2db)
 
+## Acknowledgments
 
-##  Acknowledgments
+Thanks to everyone who has contributed to Chat2DB.
 
-
-Thanks to everyone who has contributed to Chat2DB~~
-
-
-<a href="https://github.com/chat2db/Chat2DB/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=chat2db/Chat2DB" />
-</a>
-
-## Star History
-
-<a href="https://star-history.com/#CodePhiliaX/chat2db&Date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=CodePhiliaX/chat2db&type=Date&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=CodePhiliaX/chat2db&type=Date" />
-    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=CodePhiliaX/chat2db&type=Date" />
-  </picture>
+<a href="https://github.com/OtterMind/Chat2DB/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=OtterMind/Chat2DB" alt="Chat2DB contributors" />
 </a>
 
 ## License
-The primary license used by this software is the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0), supplemented by the [Chat2DB License](./Chat2DB_LICENSE).
 
+Chat2DB Community version 5.3.0 and later is available under the
+[license terms in this repository](./LICENSE). This is a source-available
+license based on the Apache License 2.0 with additional conditions. Chat2DB
+releases published before version 5.3.0, including version 0.3.7 and the
+earlier historical tags, remain under the Apache License 2.0.

@@ -1,9 +1,9 @@
 ---
 title: buzz
-date: 2026-07-24T14:24:48+08:00
+date: 2026-07-25T14:16:29+08:00
 draft: False
-featuredImage: https://images.unsplash.com/photo-1782730953862-c3a5dfe55003?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ4NzQyNzl8&ixlib=rb-4.1.0
-featuredImagePreview: https://images.unsplash.com/photo-1782730953862-c3a5dfe55003?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ4NzQyNzl8&ixlib=rb-4.1.0
+featuredImage: https://images.unsplash.com/photo-1783961859503-2f6cd85f6e87?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ5NjAxODB8&ixlib=rb-4.1.0
+featuredImagePreview: https://images.unsplash.com/photo-1783961859503-2f6cd85f6e87?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ5NjAxODB8&ixlib=rb-4.1.0
 ---
 
 # [block/buzz](https://github.com/block/buzz)
@@ -163,6 +163,8 @@ just dev   # starts the relay + desktop app together
 Relay on `ws://localhost:3000`. Desktop app pops up. You're in.
 
 For a split-terminal workflow (relay logs separate from Vite output), use `just relay` in one terminal and `just desktop-dev` in another.
+
+Want a single-node / VPS relay instead of the local-dev stack? Use the production Compose bundle in [`deploy/compose/`](deploy/compose/README.md) (`docker compose` + Postgres, Redis, MinIO, optional Caddy/TLS). The root [`docker-compose.yml`](docker-compose.yml) is for day-to-day development only.
 
 For agents, set `BUZZ_PRIVATE_KEY` and use [`buzz-cli`](crates/buzz-cli) — JSON in, JSON out, designed for LLM tool calls.
 

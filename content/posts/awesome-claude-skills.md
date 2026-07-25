@@ -1,9 +1,9 @@
 ---
 title: awesome-claude-skills
-date: 2026-07-24T14:25:49+08:00
+date: 2026-07-25T14:16:47+08:00
 draft: False
-featuredImage: https://images.unsplash.com/photo-1783733319585-339a3ba70739?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ4NzQyNzl8&ixlib=rb-4.1.0
-featuredImagePreview: https://images.unsplash.com/photo-1783733319585-339a3ba70739?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ4NzQyNzl8&ixlib=rb-4.1.0
+featuredImage: https://images.unsplash.com/photo-1758024834021-f39d8db6b071?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ5NjAxODB8&ixlib=rb-4.1.0
+featuredImagePreview: https://images.unsplash.com/photo-1758024834021-f39d8db6b071?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ5NjAxODB8&ixlib=rb-4.1.0
 ---
 
 # [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills)
@@ -45,14 +45,17 @@ featuredImagePreview: https://images.unsplash.com/photo-1783733319585-339a3ba707
 
 A comprehensive and curated list of 1000+ production ready and practical Claude Skills and Plugins for enhancing productivity across usecases on not just Claude.ai, Claude Code, but also across coding agents like Codex, Cursor, Gemini CLI, Antigravity and more.
 
+## Give your skills real-world actions
 
-> **Want skills that do more than generate text?** Claude can send emails, create issues, post to Slack, and take actions across 1000+ apps. [See how →](./connect/)
+Skills tell your agent **how** to work. An MCP Gateway gives it secure access to the tools it needs.
+
+Composio [MCP Gateway](https://composio.dev/mcp-gateway) provides a single MCP endpoint for 1,000+ integrations with built-in authentication, team-based access controls, audit logs, and production-ready reliability.
 
 ---
 
-## Quickstart: Connect Claude to 500+ Apps
+## Quickstart: Connect Claude to 1000+ Apps
 
-The **connect-apps** plugin lets Claude perform real actions - send emails, create issues, post to Slack. It handles auth and connects to 500+ apps using Composio under the hood.
+The **connect-apps** plugin lets Claude perform real actions - send emails, create issues, post to Slack. It handles auth and connects to 1000+ apps using Composio under the hood.
 
 ### 1. Install the Plugin
 
@@ -77,7 +80,7 @@ claude
 
 > **Want skills that do more than generate text?** Claude can send emails, create issues, post to Slack, and take actions across 1000+ apps. [See how →](./connect/)
 
-If you receive the email, Claude is now connected to 500+ apps.
+If you receive the email, Claude is now connected to 1000+ apps.
 
 **[See all supported apps →](https://composio.dev/toolkits)**
 
@@ -508,5 +511,3 @@ Individual skills may have different licenses - please check each skill's folder
 ---
 
 **Note**: Claude Skills work across Claude.ai, Claude Code, and the Claude API. Once you create a skill, it's portable across all platforms, making your workflows consistent everywhere you use Claude.
-
-- [AgentsKB](https://agentskb.com) - Upgrade your AI with researched answers. We did the research so your AI gets it right the first time.

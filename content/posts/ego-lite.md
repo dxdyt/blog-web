@@ -1,9 +1,9 @@
 ---
 title: ego-lite
-date: 2026-07-24T14:25:23+08:00
+date: 2026-07-25T14:17:26+08:00
 draft: False
-featuredImage: https://images.unsplash.com/photo-1782141249805-ca318d883859?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ4NzQyNzl8&ixlib=rb-4.1.0
-featuredImagePreview: https://images.unsplash.com/photo-1782141249805-ca318d883859?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ4NzQyNzl8&ixlib=rb-4.1.0
+featuredImage: https://images.unsplash.com/photo-1783962211635-ef0af72c7759?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ5NjAxODB8&ixlib=rb-4.1.0
+featuredImagePreview: https://images.unsplash.com/photo-1783962211635-ef0af72c7759?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ5NjAxODB8&ixlib=rb-4.1.0
 ---
 
 # [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite)
@@ -13,6 +13,8 @@ featuredImagePreview: https://images.unsplash.com/photo-1782141249805-ca318d8838
 <img src="docs/assets/banner.png" alt="ego lite" width="100%" />
 
 **The fastest browser for AI agents to run web automation**
+
+<a href="https://trendshift.io/repositories/42334?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-42334" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/42334" alt="citrolabs%2Fego-lite | Trendshift" width="250" height="55"/></a>
 
 <p>
   <a href="https://cdn.ego.app/channel/github_github_referral/setup/macos/arm64/egolite.dmg"><img src="https://img.shields.io/badge/Download-Apple%20Silicon-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Download for Apple Silicon" /></a>

@@ -1,9 +1,9 @@
 ---
 title: worldmonitor
-date: 2026-07-24T14:24:58+08:00
+date: 2026-07-25T14:16:38+08:00
 draft: False
-featuredImage: https://images.unsplash.com/photo-1783232952209-f465316d4730?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ4NzQyNzl8&ixlib=rb-4.1.0
-featuredImagePreview: https://images.unsplash.com/photo-1783232952209-f465316d4730?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ4NzQyNzl8&ixlib=rb-4.1.0
+featuredImage: https://images.unsplash.com/photo-1783201475741-398323136581?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ5NjAxODB8&ixlib=rb-4.1.0
+featuredImagePreview: https://images.unsplash.com/photo-1783201475741-398323136581?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ5NjAxODB8&ixlib=rb-4.1.0
 ---
 
 # [koala73/worldmonitor](https://github.com/koala73/worldmonitor)
