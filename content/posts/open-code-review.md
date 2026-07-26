@@ -1,9 +1,9 @@
 ---
 title: open-code-review
-date: 2026-07-24T14:26:11+08:00
+date: 2026-07-26T14:35:20+08:00
 draft: False
-featuredImage: https://images.unsplash.com/photo-1779804597879-ee95331493de?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ4NzQyNzl8&ixlib=rb-4.1.0
-featuredImagePreview: https://images.unsplash.com/photo-1779804597879-ee95331493de?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ4NzQyNzl8&ixlib=rb-4.1.0
+featuredImage: https://images.unsplash.com/photo-1782851785817-8b5f3d4d17cf?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUwNDc3MDN8&ixlib=rb-4.1.0
+featuredImagePreview: https://images.unsplash.com/photo-1782851785817-8b5f3d4d17cf?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUwNDc3MDN8&ixlib=rb-4.1.0
 ---
 
 # [alibaba/open-code-review](https://github.com/alibaba/open-code-review)
@@ -175,9 +175,10 @@ Full documentation lives at **[open-codereview.ai/docs](https://open-codereview.
 - [Review Rules](https://open-codereview.ai/docs/review-rules) — customize review rules with path filtering and targeting
 - [Configuration](https://open-codereview.ai/docs/configuration) — config keys and environment variables
 - [MCP Server](https://open-codereview.ai/docs/mcp) — extend the review agent with external tools
-- Coding Agent Integrations — integrate OCR into Claude Code, Codex, Cursor, etc.
+- Coding Agent Integrations — integrate OCR into Claude Code, Codex, Cursor, OpenCode, etc.
   - [Skill](https://open-codereview.ai/docs/agent-skill) — install as a reusable agent skill
   - [Plugin](https://open-codereview.ai/docs/claude-code) — install as a Claude Code / Codex / Cursor plugin
+  - [OpenCode](plugins/open-code-review/opencode/README.md) — install native review tools and slash commands
   - [Delegation Mode](https://open-codereview.ai/docs/delegate) — let your agent review using its own LLM
 - [CI/CD Integration](https://open-codereview.ai/docs/cicd) — GitHub Actions, GitLab CI, GitFlic CI, and Gerrit integration
 - [Session Viewer](https://open-codereview.ai/docs/viewer) — browse and replay review sessions in browser

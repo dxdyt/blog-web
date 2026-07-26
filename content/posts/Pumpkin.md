@@ -1,9 +1,9 @@
 ---
 title: Pumpkin
-date: 2026-07-25T14:16:55+08:00
+date: 2026-07-26T14:36:17+08:00
 draft: False
-featuredImage: https://images.unsplash.com/photo-1778084708647-9ee26217bb9e?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ5NjAxODB8&ixlib=rb-4.1.0
-featuredImagePreview: https://images.unsplash.com/photo-1778084708647-9ee26217bb9e?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ5NjAxODB8&ixlib=rb-4.1.0
+featuredImage: https://images.unsplash.com/photo-1783962211635-ef0af72c7759?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUwNDc3MDN8&ixlib=rb-4.1.0
+featuredImagePreview: https://images.unsplash.com/photo-1783962211635-ef0af72c7759?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUwNDc3MDN8&ixlib=rb-4.1.0
 ---
 
 # [Pumpkin-MC/Pumpkin](https://github.com/Pumpkin-MC/Pumpkin)

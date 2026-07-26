@@ -1,9 +1,9 @@
 ---
 title: skills
-date: 2026-07-25T14:18:04+08:00
+date: 2026-07-26T14:36:33+08:00
 draft: False
-featuredImage: https://images.unsplash.com/photo-1781820044483-8fe40e977502?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ5NjAxODB8&ixlib=rb-4.1.0
-featuredImagePreview: https://images.unsplash.com/photo-1781820044483-8fe40e977502?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ5NjAxODB8&ixlib=rb-4.1.0
+featuredImage: https://images.unsplash.com/photo-1782851785817-8b5f3d4d17cf?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUwNDc3MDN8&ixlib=rb-4.1.0
+featuredImagePreview: https://images.unsplash.com/photo-1782851785817-8b5f3d4d17cf?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUwNDc3MDN8&ixlib=rb-4.1.0
 ---
 
 # [mattpocock/skills](https://github.com/mattpocock/skills)

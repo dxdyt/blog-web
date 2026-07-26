@@ -1,9 +1,9 @@
 ---
 title: dive-into-llms
-date: 2026-07-25T14:18:14+08:00
+date: 2026-07-26T14:36:55+08:00
 draft: False
-featuredImage: https://images.unsplash.com/photo-1783211645401-44ddd7605256?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ5NjAxODB8&ixlib=rb-4.1.0
-featuredImagePreview: https://images.unsplash.com/photo-1783211645401-44ddd7605256?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ5NjAxODB8&ixlib=rb-4.1.0
+featuredImage: https://images.unsplash.com/photo-1783961859503-2f6cd85f6e87?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUwNDc3MDN8&ixlib=rb-4.1.0
+featuredImagePreview: https://images.unsplash.com/photo-1783961859503-2f6cd85f6e87?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUwNDc3MDN8&ixlib=rb-4.1.0
 ---
 
 # [Lordog/dive-into-llms](https://github.com/Lordog/dive-into-llms)

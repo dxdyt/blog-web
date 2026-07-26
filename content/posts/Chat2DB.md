@@ -1,15 +1,19 @@
 ---
 title: Chat2DB
-date: 2026-07-25T14:18:26+08:00
+date: 2026-07-26T14:37:13+08:00
 draft: False
-featuredImage: https://images.unsplash.com/photo-1783961859503-2f6cd85f6e87?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ5NjAxODB8&ixlib=rb-4.1.0
-featuredImagePreview: https://images.unsplash.com/photo-1783961859503-2f6cd85f6e87?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ5NjAxODB8&ixlib=rb-4.1.0
+featuredImage: https://images.unsplash.com/photo-1782851785817-8b5f3d4d17cf?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUwNDc3MDN8&ixlib=rb-4.1.0
+featuredImagePreview: https://images.unsplash.com/photo-1782851785817-8b5f3d4d17cf?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUwNDc3MDN8&ixlib=rb-4.1.0
 ---
 
 # [OtterMind/Chat2DB](https://github.com/OtterMind/Chat2DB)
 
 <div align="center">
   <img src="./icon.png" alt="Chat2DB" width="100">
+  <div align="center">
+  Powered by  <a href="https://ottermind.ai">OtterMind</a>
+</div>
+  <br/>
   <p><strong>An AI-powered database client and SQL workspace for developers, DBAs, analysts, and data teams.</strong></p>
 </div>
 
@@ -204,6 +208,12 @@ java -Dloader.path=chat2db-community-server/chat2db-community-start/target/lib \
 ```bash
 ./docker/docker-build.sh 5.3.0 chat2db/chat2db:5.3.0
 ```
+
+## Database guides
+
+Step-by-step guides for connecting Chat2DB Community to specific databases:
+
+- [BigQuery](./docs/guides/bigquery.md) — Google BigQuery via a Google Cloud service account.
 
 ## Community vs Commercial Editions
 

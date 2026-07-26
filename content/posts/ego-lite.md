@@ -1,9 +1,9 @@
 ---
 title: ego-lite
-date: 2026-07-25T14:17:26+08:00
+date: 2026-07-26T14:35:33+08:00
 draft: False
-featuredImage: https://images.unsplash.com/photo-1783962211635-ef0af72c7759?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ5NjAxODB8&ixlib=rb-4.1.0
-featuredImagePreview: https://images.unsplash.com/photo-1783962211635-ef0af72c7759?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ5NjAxODB8&ixlib=rb-4.1.0
+featuredImage: https://images.unsplash.com/photo-1783961859503-2f6cd85f6e87?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUwNDc3MDN8&ixlib=rb-4.1.0
+featuredImagePreview: https://images.unsplash.com/photo-1783961859503-2f6cd85f6e87?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUwNDc3MDN8&ixlib=rb-4.1.0
 ---
 
 # [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite)
