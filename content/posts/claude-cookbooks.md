@@ -1,9 +1,9 @@
 ---
 title: claude-cookbooks
-date: 2026-07-26T14:35:49+08:00
+date: 2026-07-27T15:31:14+08:00
 draft: False
-featuredImage: https://images.unsplash.com/photo-1783327898796-aaa7a3a10b2d?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUwNDc3MDN8&ixlib=rb-4.1.0
-featuredImagePreview: https://images.unsplash.com/photo-1783327898796-aaa7a3a10b2d?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUwNDc3MDN8&ixlib=rb-4.1.0
+featuredImage: https://images.unsplash.com/photo-1781946671176-d81ac62bde02?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUxMzczNjR8&ixlib=rb-4.1.0
+featuredImagePreview: https://images.unsplash.com/photo-1781946671176-d81ac62bde02?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUxMzczNjR8&ixlib=rb-4.1.0
 ---
 
 # [anthropics/claude-cookbooks](https://github.com/anthropics/claude-cookbooks)

@@ -1,9 +1,9 @@
 ---
 title: aisuite
-date: 2026-07-26T14:37:22+08:00
+date: 2026-07-27T15:31:05+08:00
 draft: False
-featuredImage: https://images.unsplash.com/photo-1782851785817-8b5f3d4d17cf?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUwNDc3MDN8&ixlib=rb-4.1.0
-featuredImagePreview: https://images.unsplash.com/photo-1782851785817-8b5f3d4d17cf?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUwNDc3MDN8&ixlib=rb-4.1.0
+featuredImage: https://images.unsplash.com/photo-1782116946694-4f0ce45f09a8?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUxMzczNjR8&ixlib=rb-4.1.0
+featuredImagePreview: https://images.unsplash.com/photo-1782116946694-4f0ce45f09a8?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUxMzczNjR8&ixlib=rb-4.1.0
 ---
 
 # [andrewyng/aisuite](https://github.com/andrewyng/aisuite)

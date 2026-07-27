@@ -1,9 +1,9 @@
 ---
 title: buzz
-date: 2026-07-26T14:35:12+08:00
+date: 2026-07-27T15:29:49+08:00
 draft: False
-featuredImage: https://images.unsplash.com/photo-1783327898796-aaa7a3a10b2d?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUwNDc3MDN8&ixlib=rb-4.1.0
-featuredImagePreview: https://images.unsplash.com/photo-1783327898796-aaa7a3a10b2d?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUwNDc3MDN8&ixlib=rb-4.1.0
+featuredImage: https://images.unsplash.com/photo-1782071777327-b3caeb8d7a4b?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUxMzczNjR8&ixlib=rb-4.1.0
+featuredImagePreview: https://images.unsplash.com/photo-1782071777327-b3caeb8d7a4b?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUxMzczNjR8&ixlib=rb-4.1.0
 ---
 
 # [block/buzz](https://github.com/block/buzz)
