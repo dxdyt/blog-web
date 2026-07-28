@@ -1,9 +1,9 @@
 ---
 title: jenkins
-date: 2026-07-27T15:31:37+08:00
+date: 2026-07-28T14:26:43+08:00
 draft: False
-featuredImage: https://images.unsplash.com/photo-1783692218796-cf4ddfd0d877?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUxMzczNjR8&ixlib=rb-4.1.0
-featuredImagePreview: https://images.unsplash.com/photo-1783692218796-cf4ddfd0d877?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUxMzczNjR8&ixlib=rb-4.1.0
+featuredImage: https://images.unsplash.com/photo-1784817552852-f22ae5d73def?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUyMTk5MjZ8&ixlib=rb-4.1.0
+featuredImagePreview: https://images.unsplash.com/photo-1784817552852-f22ae5d73def?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUyMTk5MjZ8&ixlib=rb-4.1.0
 ---
 
 # [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins)

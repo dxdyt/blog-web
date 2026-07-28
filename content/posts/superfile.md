@@ -1,9 +1,9 @@
 ---
 title: superfile
-date: 2026-07-27T15:30:11+08:00
+date: 2026-07-28T14:26:02+08:00
 draft: False
-featuredImage: https://images.unsplash.com/photo-1782116946694-4f0ce45f09a8?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUxMzczNjR8&ixlib=rb-4.1.0
-featuredImagePreview: https://images.unsplash.com/photo-1782116946694-4f0ce45f09a8?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUxMzczNjR8&ixlib=rb-4.1.0
+featuredImage: https://images.unsplash.com/photo-1777471369659-e3b23a4899f5?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUyMTk5MjZ8&ixlib=rb-4.1.0
+featuredImagePreview: https://images.unsplash.com/photo-1777471369659-e3b23a4899f5?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUyMTk5MjZ8&ixlib=rb-4.1.0
 ---
 
 # [yorukot/superfile](https://github.com/yorukot/superfile)
@@ -253,11 +253,11 @@ Thanks to JetBrains team for providing open-source licenses to support the maint
 
 **THANKS FOR All OF YOUR STARS!** Your stars are my motivation to keep updating!
 
-<a href="https://star-history.com/#yorukot/superfile&Timeline">
+<a href="https://www.star-history.com/?repos=yorukot%2Fsuperfile&type=date&legend=top-left">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=yorukot/superfile&type=Timeline&theme=dark" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=yorukot/superfile&type=Timeline" />
-   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=yorukot/superfile&type=Timeline" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=yorukot/superfile&type=date&theme=dark&legend=top-left&sealed_token=nEoMOYsfp1zwZ7rT-Fm6VR2yTa6cwW35VR0BwVxTuE8Dt17vRcRIQUFXeWdh6lZixlAl5e_fIVFs2Xe4cRdvAnexR5Q6JqlGVZK05Iu0mko8gYLjTdjq0g" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=yorukot/superfile&type=date&legend=top-left&sealed_token=nEoMOYsfp1zwZ7rT-Fm6VR2yTa6cwW35VR0BwVxTuE8Dt17vRcRIQUFXeWdh6lZixlAl5e_fIVFs2Xe4cRdvAnexR5Q6JqlGVZK05Iu0mko8gYLjTdjq0g" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=yorukot/superfile&type=date&legend=top-left&sealed_token=nEoMOYsfp1zwZ7rT-Fm6VR2yTa6cwW35VR0BwVxTuE8Dt17vRcRIQUFXeWdh6lZixlAl5e_fIVFs2Xe4cRdvAnexR5Q6JqlGVZK05Iu0mko8gYLjTdjq0g" />
  </picture>
 </a>
 

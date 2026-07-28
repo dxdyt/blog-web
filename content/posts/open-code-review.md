@@ -1,9 +1,9 @@
 ---
 title: open-code-review
-date: 2026-07-27T15:30:58+08:00
+date: 2026-07-28T14:26:34+08:00
 draft: False
-featuredImage: https://images.unsplash.com/photo-1782116946694-4f0ce45f09a8?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUxMzczNjR8&ixlib=rb-4.1.0
-featuredImagePreview: https://images.unsplash.com/photo-1782116946694-4f0ce45f09a8?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUxMzczNjR8&ixlib=rb-4.1.0
+featuredImage: https://images.unsplash.com/photo-1782252152135-f4fa52702e5f?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUyMTk5MjZ8&ixlib=rb-4.1.0
+featuredImagePreview: https://images.unsplash.com/photo-1782252152135-f4fa52702e5f?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUyMTk5MjZ8&ixlib=rb-4.1.0
 ---
 
 # [alibaba/open-code-review](https://github.com/alibaba/open-code-review)

@@ -1,9 +1,9 @@
 ---
 title: Kronos
-date: 2026-07-27T15:30:48+08:00
+date: 2026-07-28T14:26:28+08:00
 draft: False
-featuredImage: https://images.unsplash.com/photo-1782636992689-567b738c3591?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUxMzczNjR8&ixlib=rb-4.1.0
-featuredImagePreview: https://images.unsplash.com/photo-1782636992689-567b738c3591?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUxMzczNjR8&ixlib=rb-4.1.0
+featuredImage: https://images.unsplash.com/photo-1784273890138-1bb234e16759?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUyMTk5MjZ8&ixlib=rb-4.1.0
+featuredImagePreview: https://images.unsplash.com/photo-1784273890138-1bb234e16759?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUyMTk5MjZ8&ixlib=rb-4.1.0
 ---
 
 # [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos)

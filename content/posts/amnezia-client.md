@@ -1,9 +1,9 @@
 ---
 title: amnezia-client
-date: 2026-07-27T15:31:45+08:00
+date: 2026-07-28T14:25:42+08:00
 draft: False
-featuredImage: https://images.unsplash.com/photo-1782162328048-d438946b3c3f?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUxMzczNjR8&ixlib=rb-4.1.0
-featuredImagePreview: https://images.unsplash.com/photo-1782162328048-d438946b3c3f?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUxMzczNjR8&ixlib=rb-4.1.0
+featuredImage: https://images.unsplash.com/photo-1782295506377-5319cc5062d1?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUyMTk5MjZ8&ixlib=rb-4.1.0
+featuredImagePreview: https://images.unsplash.com/photo-1782295506377-5319cc5062d1?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUyMTk5MjZ8&ixlib=rb-4.1.0
 ---
 
 # [amnezia-vpn/amnezia-client](https://github.com/amnezia-vpn/amnezia-client)

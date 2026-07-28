@@ -1,9 +1,9 @@
 ---
 title: impeccable
-date: 2026-07-27T15:30:39+08:00
+date: 2026-07-28T14:26:19+08:00
 draft: False
-featuredImage: https://images.unsplash.com/photo-1783201033923-31d14804da1c?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUxMzczNjR8&ixlib=rb-4.1.0
-featuredImagePreview: https://images.unsplash.com/photo-1783201033923-31d14804da1c?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUxMzczNjR8&ixlib=rb-4.1.0
+featuredImage: https://images.unsplash.com/photo-1782806007529-90a2ab4b98d9?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUyMTk5MjZ8&ixlib=rb-4.1.0
+featuredImagePreview: https://images.unsplash.com/photo-1782806007529-90a2ab4b98d9?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUyMTk5MjZ8&ixlib=rb-4.1.0
 ---
 
 # [pbakaus/impeccable](https://github.com/pbakaus/impeccable)
