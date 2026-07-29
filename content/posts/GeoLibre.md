@@ -1,9 +1,9 @@
 ---
 title: GeoLibre
-date: 2026-07-28T14:25:55+08:00
+date: 2026-07-29T14:30:38+08:00
 draft: False
-featuredImage: https://images.unsplash.com/photo-1783685157642-ec5a1b54b922?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUyMTk5MjZ8&ixlib=rb-4.1.0
-featuredImagePreview: https://images.unsplash.com/photo-1783685157642-ec5a1b54b922?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUyMTk5MjZ8&ixlib=rb-4.1.0
+featuredImage: https://images.unsplash.com/photo-1785086020930-201493e338a2?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUzMDY1Njh8&ixlib=rb-4.1.0
+featuredImagePreview: https://images.unsplash.com/photo-1785086020930-201493e338a2?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUzMDY1Njh8&ixlib=rb-4.1.0
 ---
 
 # [opengeos/GeoLibre](https://github.com/opengeos/GeoLibre)

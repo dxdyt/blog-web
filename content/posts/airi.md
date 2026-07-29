@@ -1,9 +1,9 @@
 ---
 title: airi
-date: 2026-07-28T14:25:48+08:00
+date: 2026-07-29T14:29:50+08:00
 draft: False
-featuredImage: https://images.unsplash.com/photo-1782295506377-5319cc5062d1?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUyMTk5MjZ8&ixlib=rb-4.1.0
-featuredImagePreview: https://images.unsplash.com/photo-1782295506377-5319cc5062d1?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUyMTk5MjZ8&ixlib=rb-4.1.0
+featuredImage: https://images.unsplash.com/photo-1783415337555-638fcdd02ba7?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUzMDY1Njh8&ixlib=rb-4.1.0
+featuredImagePreview: https://images.unsplash.com/photo-1783415337555-638fcdd02ba7?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUzMDY1Njh8&ixlib=rb-4.1.0
 ---
 
 # [moeru-ai/airi](https://github.com/moeru-ai/airi)

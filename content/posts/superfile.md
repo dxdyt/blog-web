@@ -1,9 +1,9 @@
 ---
 title: superfile
-date: 2026-07-28T14:26:02+08:00
+date: 2026-07-29T14:30:57+08:00
 draft: False
-featuredImage: https://images.unsplash.com/photo-1777471369659-e3b23a4899f5?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUyMTk5MjZ8&ixlib=rb-4.1.0
-featuredImagePreview: https://images.unsplash.com/photo-1777471369659-e3b23a4899f5?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUyMTk5MjZ8&ixlib=rb-4.1.0
+featuredImage: https://images.unsplash.com/photo-1784372998244-d24f10e9a437?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUzMDY1Njh8&ixlib=rb-4.1.0
+featuredImagePreview: https://images.unsplash.com/photo-1784372998244-d24f10e9a437?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUzMDY1Njh8&ixlib=rb-4.1.0
 ---
 
 # [yorukot/superfile](https://github.com/yorukot/superfile)

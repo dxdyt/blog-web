@@ -1,9 +1,9 @@
 ---
 title: claude-video
-date: 2026-07-28T14:26:48+08:00
+date: 2026-07-29T14:31:07+08:00
 draft: False
-featuredImage: https://images.unsplash.com/photo-1782252152135-f4fa52702e5f?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUyMTk5MjZ8&ixlib=rb-4.1.0
-featuredImagePreview: https://images.unsplash.com/photo-1782252152135-f4fa52702e5f?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUyMTk5MjZ8&ixlib=rb-4.1.0
+featuredImage: https://images.unsplash.com/photo-1783675951657-17a0e9678b5c?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUzMDY1Njh8&ixlib=rb-4.1.0
+featuredImagePreview: https://images.unsplash.com/photo-1783675951657-17a0e9678b5c?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUzMDY1Njh8&ixlib=rb-4.1.0
 ---
 
 # [bradautomates/claude-video](https://github.com/bradautomates/claude-video)
