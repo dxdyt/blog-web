@@ -1,9 +1,9 @@
 ---
 title: book-to-skill
-date: 2026-07-29T14:30:32+08:00
+date: 2026-07-30T14:28:12+08:00
 draft: False
-featuredImage: https://images.unsplash.com/photo-1782840784409-3ed7096efd1e?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUzMDY1Njh8&ixlib=rb-4.1.0
-featuredImagePreview: https://images.unsplash.com/photo-1782840784409-3ed7096efd1e?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUzMDY1Njh8&ixlib=rb-4.1.0
+featuredImage: https://images.unsplash.com/photo-1777565461373-65be206137a0?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUzOTI3NjZ8&ixlib=rb-4.1.0
+featuredImagePreview: https://images.unsplash.com/photo-1777565461373-65be206137a0?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUzOTI3NjZ8&ixlib=rb-4.1.0
 ---
 
 # [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill)

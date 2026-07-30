@@ -1,9 +1,9 @@
 ---
 title: editor
-date: 2026-07-29T14:29:36+08:00
+date: 2026-07-30T14:28:03+08:00
 draft: False
-featuredImage: https://images.unsplash.com/photo-1784372998244-d24f10e9a437?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUzMDY1Njh8&ixlib=rb-4.1.0
-featuredImagePreview: https://images.unsplash.com/photo-1784372998244-d24f10e9a437?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUzMDY1Njh8&ixlib=rb-4.1.0
+featuredImage: https://images.unsplash.com/photo-1782838849162-56fd86654bfa?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUzOTI3NjZ8&ixlib=rb-4.1.0
+featuredImagePreview: https://images.unsplash.com/photo-1782838849162-56fd86654bfa?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUzOTI3NjZ8&ixlib=rb-4.1.0
 ---
 
 # [pascalorg/editor](https://github.com/pascalorg/editor)

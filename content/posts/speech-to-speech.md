@@ -1,9 +1,9 @@
 ---
 title: speech-to-speech
-date: 2026-07-29T14:30:25+08:00
+date: 2026-07-30T14:26:31+08:00
 draft: False
-featuredImage: https://images.unsplash.com/photo-1783685157590-aefa2a8c8e16?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUzMDY1Njh8&ixlib=rb-4.1.0
-featuredImagePreview: https://images.unsplash.com/photo-1783685157590-aefa2a8c8e16?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUzMDY1Njh8&ixlib=rb-4.1.0
+featuredImage: https://images.unsplash.com/photo-1764377845793-77e68f882f3f?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUzOTI3NjZ8&ixlib=rb-4.1.0
+featuredImagePreview: https://images.unsplash.com/photo-1764377845793-77e68f882f3f?ixid=M3w0NjAwMjJ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUzOTI3NjZ8&ixlib=rb-4.1.0
 ---
 
 # [huggingface/speech-to-speech](https://github.com/huggingface/speech-to-speech)
