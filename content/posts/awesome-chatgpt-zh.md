@@ -752,7 +752,7 @@ Lightning-AI 基于nanoGPT的LLaMA语言模型的实现。支持量化，LoRA微
 
 - [Midjourney](https://www.midjourney.com/home/)  
 - [MidJourney提示词工具](https://aijiaolian.chat/midjourney)
-- [Stable Diffusion](https://stablediffusionweb.com/)  
+- [Stable Diffusion](https://yeri.ai/)  
 - [DALL·E 2](https://labs.openai.com/)
 
 ### 代码生成
